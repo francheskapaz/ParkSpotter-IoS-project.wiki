@@ -1,10 +1,23 @@
-Welcome to the ParkSpotter-IoS-project wiki!
+# Welcome to the ParkSpotter-IoS-project wiki!
 
 Qui troverai informazioni utili e risorse correlate al nostro progetto.
 
-[Guida all'Installazione]: Istruzioni dettagliate su come configurare ed eseguire il nostro progetto su diverse piattaforme.
+## Links
+- [API documentation]()
+- [Deployment]()
+
+## Strategia di branching 
+**Feature branching**. Ogni user story è stata sviluppata su un branch dedicato. Alla fine dello sprint è stato fatto un merge di tutti i branch per poter rilasciare la prima release.
+
+## Product backlog
+
+## Definition of Done
+* Il codice è adeguatamente commentato.
+* Il codice è stato controllato e testato.
+* La documentazione è scritta e controllata.
+* Sono stati fatti tutti i commit del codice e il merge nel branch principale.
 
 
-...
 
-[Guida all'Uso]: Tutorial passo-passo su come utilizzare le funzionalità principali del nostro progetto.
+ 
+
