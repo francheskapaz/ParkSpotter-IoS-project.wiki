@@ -4,7 +4,8 @@ Qui troverai informazioni utili e risorse correlate al nostro progetto.
 
 ## Links
 - [API documentation]()
-- [Deployment]()
+- Deployment
+  [Deployment]()
 
 ## Strategia di branching 
 **Feature branching**. Ogni user story è stata sviluppata su un branch dedicato. Alla fine dello sprint è stato fatto un merge di tutti i branch per poter rilasciare la prima release.
